@@ -11,7 +11,3 @@ Currently vibin' with:
 <img src="https://img.shields.io/badge/Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen"/>
 <img src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge&logo=vllm&logoColor=white" alt="vLLM"/>
 </p>
-
-<p align="center">
-Open weight models lover 🤖
-</p>
